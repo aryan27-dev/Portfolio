@@ -35,11 +35,11 @@ export default function Contact() {
           </span>
           <h2 className="mt-3 text-3xl md:text-4xl font-bold text-stone-900">
             Get In{" "}
-            <span className="text-orange-700 ">
+            <span className="text-orange-600 ">
               Touch
             </span>
           </h2>
-          <p className="mt-4 text-stone-500 max-w-xl mx-auto text-sm">
+          <p className="mt-4 text-stone-700 max-w-xl mx-auto text-sm">
             Whether you have a project in mind, want to collaborate, or just
             want to say hi — my inbox is always open!
           </p>
@@ -58,8 +58,8 @@ export default function Contact() {
               {
                 icon: <Mail size={20} className="text-orange-600" />,
                 label: "Email",
-                value: "aryan@example.com",
-                href: "mailto:aryan@example.com",
+                value: "aryan.waghmare300@gmail.com",
+                href: "mailto:aryan.waghmare300@gmail.com",
               },
               {
                 icon: <MapPin size={20} className="text-amber-600" />,
@@ -70,13 +70,13 @@ export default function Contact() {
             ].map((item) => (
               <div
                 key={item.label}
-                className="flex items-start gap-4 p-5 rounded-2xl border border-stone-200 bg-stone-100/80 hover:border-orange-200 transition-colors"
+                className="flex items-start gap-4 p-5 rounded-2xl border border-stone-300 bg-white shadow-sm border-stone-200 hover:border-orange-200 transition-colors"
               >
-                <div className="w-10 h-10 rounded-xl bg-stone-200 flex items-center justify-center flex-shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center flex-shrink-0">
                   {item.icon}
                 </div>
                 <div>
-                  <p className="text-xs text-stone-500 uppercase tracking-wider mb-1">
+                  <p className="text-xs text-stone-700 uppercase tracking-wider mb-1">
                     {item.label}
                   </p>
                   {item.href ? (
@@ -91,8 +91,8 @@ export default function Contact() {
             ))}
 
             {/* Social links */}
-            <div className="p-5 rounded-2xl border border-stone-200 bg-stone-100/80">
-              <p className="text-xs text-stone-500 uppercase tracking-wider mb-4">
+            <div className="p-5 rounded-2xl border border-stone-300 bg-white shadow-sm border-stone-200">
+              <p className="text-xs text-stone-700 uppercase tracking-wider mb-4">
                 Find me on
               </p>
               <div className="flex gap-4">
@@ -106,7 +106,7 @@ export default function Contact() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={label}
-                    className="flex items-center gap-2 px-4 py-2 rounded-xl border border-stone-200 text-stone-500 hover:border-purple-500 hover:text-orange-600 hover:bg-orange-100 transition-all duration-200 text-sm"
+                    className="flex items-center gap-2 px-4 py-2 rounded-xl border border-stone-300 text-stone-700 hover:border-purple-500 hover:text-orange-600 hover:bg-orange-100 transition-all duration-200 text-sm"
                   >
                     {icon} {label}
                   </a>
@@ -126,10 +126,10 @@ export default function Contact() {
           >
             {[
               { id: "name", label: "Name", type: "text", placeholder: "Aryan Waghmare" },
-              { id: "email", label: "Email", type: "email", placeholder: "aryan@example.com" },
+              { id: "email", label: "Email", type: "email", placeholder: "aryan.waghmare300@gmail.com" },
             ].map((field) => (
               <div key={field.id}>
-                <label htmlFor={field.id} className="block text-sm text-stone-500 mb-1.5">
+                <label htmlFor={field.id} className="block text-sm text-stone-700 mb-1.5">
                   {field.label}
                 </label>
                 <input
@@ -140,13 +140,13 @@ export default function Contact() {
                   placeholder={field.placeholder}
                   value={form[field.id as "name" | "email"]}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 rounded-xl bg-stone-100/80 border border-stone-200 text-stone-600 placeholder:text-stone-400 focus:outline-none focus:border-orange-200 focus:ring-1 focus:ring-purple-500/30 transition-colors text-sm"
+                  className="w-full px-4 py-3 rounded-xl bg-white shadow-sm border-stone-200 border border-stone-300 text-stone-600 placeholder:text-stone-600 focus:outline-none focus:border-orange-200 focus:ring-1 focus:ring-purple-500/30 transition-colors text-sm"
                 />
               </div>
             ))}
 
             <div>
-              <label htmlFor="message" className="block text-sm text-stone-500 mb-1.5">
+              <label htmlFor="message" className="block text-sm text-stone-700 mb-1.5">
                 Message
               </label>
               <textarea
@@ -157,7 +157,7 @@ export default function Contact() {
                 placeholder="Hey Aryan, I'd love to discuss..."
                 value={form.message}
                 onChange={handleChange}
-                className="w-full px-4 py-3 rounded-xl bg-stone-100/80 border border-stone-200 text-stone-600 placeholder:text-stone-400 focus:outline-none focus:border-orange-200 focus:ring-1 focus:ring-purple-500/30 transition-colors text-sm resize-none"
+                className="w-full px-4 py-3 rounded-xl bg-white shadow-sm border-stone-200 border border-stone-300 text-stone-600 placeholder:text-stone-600 focus:outline-none focus:border-orange-200 focus:ring-1 focus:ring-purple-500/30 transition-colors text-sm resize-none"
               />
             </div>
 

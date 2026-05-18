@@ -41,7 +41,7 @@ export default function About() {
           </span>
           <h2 className="mt-3 text-3xl md:text-4xl font-bold text-stone-900">
             Passionate Developer &amp;{" "}
-            <span className="text-orange-700 ">
+            <span className="text-orange-600 ">
               Problem Solver
             </span>
           </h2>
@@ -55,7 +55,7 @@ export default function About() {
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.7 }}
           >
-            <p className="text-stone-500 text-base leading-relaxed mb-5">
+            <p className="text-stone-700 text-base leading-relaxed mb-5">
               I&apos;m Aryan Waghmare, a 3rd-year Computer Engineering student at{" "}
               <span className="text-orange-600 font-medium">
                 Pimpri Chinchwad College of Engineering and Research (PCCOER)
@@ -63,14 +63,14 @@ export default function About() {
               . I&apos;m passionate about building impactful web applications and
               solving complex algorithmic problems.
             </p>
-            <p className="text-stone-500 text-base leading-relaxed mb-5">
+            <p className="text-stone-700 text-base leading-relaxed mb-5">
               My journey in tech spans full-stack development with modern
               frameworks like{" "}
               <span className="text-amber-600 font-medium">React, Next.js, and Node.js</span>,
               alongside solid database skills with{" "}
               <span className="text-amber-600 font-medium">MySQL and PostgreSQL</span>.
             </p>
-            <p className="text-stone-500 text-base leading-relaxed">
+            <p className="text-stone-700 text-base leading-relaxed">
               When I&apos;m not coding, I&apos;m sharpening my{" "}
               <span className="text-rose-600 font-medium">
                 Data Structures &amp; Algorithms
@@ -89,13 +89,13 @@ export default function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-80px" }}
                 transition={{ delay: i * 0.1, duration: 0.6 }}
-                className="p-5 rounded-2xl border border-stone-200 bg-stone-100/80 hover:border-orange-200 hover:bg-stone-200/50 transition-all duration-300 group"
+                className="p-5 rounded-2xl border border-stone-300 bg-white shadow-sm border-stone-200 hover:border-orange-200 hover:bg-white/50 transition-all duration-300 group"
               >
-                <div className="mb-3 w-10 h-10 rounded-xl bg-stone-200 group-hover:bg-slate-700 flex items-center justify-center transition-colors">
+                <div className="mb-3 w-10 h-10 rounded-xl bg-white group-hover:bg-slate-700 flex items-center justify-center transition-colors">
                   {item.icon}
                 </div>
                 <h3 className="text-stone-900 font-semibold mb-1">{item.title}</h3>
-                <p className="text-stone-500 text-sm leading-relaxed">{item.desc}</p>
+                <p className="text-stone-700 text-sm leading-relaxed">{item.desc}</p>
               </motion.div>
             ))}
           </div>

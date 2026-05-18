@@ -4,7 +4,7 @@ import { Download, FileText, Eye } from "lucide-react";
 
 export default function Resume() {
   return (
-    <section id="resume" className="py-24 px-6 bg-slate-950/50">
+    <section id="resume" className="py-24 px-6 bg-white">
       <div className="max-w-3xl mx-auto text-center">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -17,11 +17,11 @@ export default function Resume() {
           </span>
           <h2 className="mt-3 text-3xl md:text-4xl font-bold text-stone-900 mb-6">
             My{" "}
-            <span className="text-orange-700 ">
+            <span className="text-orange-600 ">
               Resume
             </span>
           </h2>
-          <p className="text-stone-500 mb-10 text-sm">
+          <p className="text-stone-700 mb-10 text-sm">
             Download or view my resume to learn more about my academic background,
             projects, and skills.
           </p>
@@ -40,7 +40,7 @@ export default function Resume() {
           </div>
 
           <h3 className="text-xl font-bold text-stone-900 mb-1">Aryan Waghmare</h3>
-          <p className="text-stone-500 text-sm mb-8">
+          <p className="text-stone-700 text-sm mb-8">
             Computer Engineering Student | PCCOER
           </p>
 
@@ -65,9 +65,9 @@ export default function Resume() {
             </a>
           </div>
 
-          <p className="mt-6 text-xs text-stone-400">
+          <p className="mt-6 text-xs text-stone-600">
             📄 Place your resume PDF at{" "}
-            <code className="text-stone-500 bg-stone-200 px-1.5 py-0.5 rounded">
+            <code className="text-stone-700 bg-white px-1.5 py-0.5 rounded">
               /public/resume/resume.pdf
             </code>
           </p>

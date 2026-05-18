@@ -50,7 +50,7 @@ export default function Hero() {
           className="text-5xl md:text-7xl font-extrabold mb-4 leading-tight"
         >
           Hi, I&apos;m{" "}
-          <span className="text-orange-700 ">
+          <span className="text-orange-600 ">
             Aryan Waghmare
           </span>
         </motion.h1>
@@ -59,7 +59,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.45, duration: 0.7 }}
-          className="text-lg md:text-xl text-stone-500 mb-3"
+          className="text-lg md:text-xl text-stone-700 mb-3"
         >
           Computer Engineering Student &bull; 3rd Year
         </motion.p>
@@ -68,7 +68,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.55, duration: 0.7 }}
-          className="text-base text-stone-500 mb-10"
+          className="text-base text-stone-700 mb-10"
         >
           Pimpri Chinchwad College of Engineering and Research (PCCOER)
         </motion.p>
@@ -103,7 +103,7 @@ export default function Hero() {
           {[
             { icon: <GithubIcon size={20} />, href: "https://github.com/aryan27-dev", label: "GitHub" },
             { icon: <LinkedinIcon size={20} />, href: "https://www.linkedin.com/in/aryan-waghmare-86a213261/", label: "LinkedIn" },
-            { icon: <Mail size={20} />, href: "mailto:aryan@example.com", label: "Email" },
+            { icon: <Mail size={20} />, href: "mailto:aryan.waghmare300@gmail.com", label: "Email" },
           ].map(({ icon, href, label }) => (
             <a
               key={label}
@@ -111,7 +111,7 @@ export default function Hero() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={label}
-              className="p-2.5 rounded-full border border-stone-200 text-stone-500 hover:border-purple-500 hover:text-orange-600 hover:bg-orange-100 transition-all duration-200"
+              className="p-2.5 rounded-full border border-stone-300 text-stone-700 hover:border-purple-500 hover:text-orange-600 hover:bg-orange-100 transition-all duration-200"
             >
               {icon}
             </a>
@@ -125,7 +125,7 @@ export default function Hero() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1.1, duration: 0.6 }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 text-stone-400 hover:text-orange-600 transition-colors animate-bounce"
+        className="absolute bottom-10 left-1/2 -translate-x-1/2 text-stone-600 hover:text-orange-600 transition-colors animate-bounce"
         aria-label="Scroll down"
       >
         <ChevronDown size={28} />

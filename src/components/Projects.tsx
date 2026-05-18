@@ -34,9 +34,9 @@ const projects = [
       "A platform for developers to connect, share projects, and collaborate. Includes user authentication, networking feeds, and developer interactions.",
     tags: ["Next.js", "Node.js", "Full Stack"],
     color: "from-stone-500/20 to-stone-400/10",
-    border: "border-stone-200/50",
+    border: "border-stone-300/50",
     badge: "Social Platform",
-    badgeColor: "bg-stone-200 text-stone-700",
+    badgeColor: "bg-white text-stone-700",
     github: "https://github.com/aryan27-dev",
     live: "https://devxconnect.netlify.app/home",
   },
@@ -48,7 +48,7 @@ const projects = [
     color: "from-orange-400/20 to-stone-500/10",
     border: "border-orange-200/40",
     badge: "Backend",
-    badgeColor: "bg-stone-200 text-stone-700",
+    badgeColor: "bg-white text-stone-700",
     github: "https://github.com/aryan27-dev",
     live: "#",
   },
@@ -70,11 +70,11 @@ export default function Projects() {
           </span>
           <h2 className="mt-3 text-3xl md:text-4xl font-bold text-stone-900">
             Featured{" "}
-            <span className="text-orange-700 ">
+            <span className="text-orange-600 ">
               Projects
             </span>
           </h2>
-          <p className="mt-4 text-stone-500 max-w-xl mx-auto text-sm">
+          <p className="mt-4 text-stone-700 max-w-xl mx-auto text-sm">
             A selection of projects showcasing my full-stack development and
             problem-solving abilities.
           </p>
@@ -100,7 +100,7 @@ export default function Projects() {
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-stone-500 hover:text-orange-600 transition-colors"
+                    className="text-stone-700 hover:text-orange-600 transition-colors"
                     aria-label={`${project.title} GitHub`}
                   >
                     <GithubIcon size={18} />
@@ -109,7 +109,7 @@ export default function Projects() {
                     href={project.live}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-stone-500 hover:text-amber-600 transition-colors"
+                    className="text-stone-700 hover:text-amber-600 transition-colors"
                     aria-label={`${project.title} live demo`}
                   >
                     <ExternalLink size={18} />
@@ -118,7 +118,7 @@ export default function Projects() {
               </div>
 
               <h3 className="text-lg font-bold text-stone-900 mb-2">{project.title}</h3>
-              <p className="text-stone-500 text-sm leading-relaxed mb-5">
+              <p className="text-stone-700 text-sm leading-relaxed mb-5">
                 {project.description}
               </p>
 
@@ -127,7 +127,7 @@ export default function Projects() {
                 {project.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="text-xs px-2.5 py-1 rounded-md bg-stone-200/80 text-stone-500 border border-stone-200/50"
+                    className="text-xs px-2.5 py-1 rounded-md bg-white/80 text-stone-700 border border-stone-300/50"
                   >
                     {tag}
                   </span>

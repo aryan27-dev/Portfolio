@@ -56,7 +56,7 @@ const techBadges = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-24 px-6 bg-slate-950/50">
+    <section id="skills" className="py-24 px-6 bg-white">
       <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -70,7 +70,7 @@ export default function Skills() {
           </span>
           <h2 className="mt-3 text-3xl md:text-4xl font-bold text-stone-900">
             Skills &amp;{" "}
-            <span className="text-orange-700 ">
+            <span className="text-orange-600 ">
               Technologies
             </span>
           </h2>
@@ -85,7 +85,7 @@ export default function Skills() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ delay: ci * 0.1, duration: 0.6 }}
-              className={`p-6 rounded-2xl border ${cat.borderColor} bg-stone-100/80 hover:bg-stone-200/60 transition-all duration-300`}
+              className={`p-6 rounded-2xl border ${cat.borderColor} bg-white shadow-sm border-stone-200 hover:bg-white/60 transition-all duration-300`}
             >
               <h3 className={`text-sm font-semibold uppercase tracking-wider mb-5 bg-gradient-to-r ${cat.color} `}>
                 {cat.title}
@@ -97,7 +97,7 @@ export default function Skills() {
                       <span className="text-stone-600 flex items-center gap-2">
                         <span>{skill.icon}</span> {skill.name}
                       </span>
-                      <span className="text-stone-500">{skill.level}%</span>
+                      <span className="text-stone-700">{skill.level}%</span>
                     </div>
                     <div className="h-1.5 rounded-full bg-slate-700/80 overflow-hidden">
                       <motion.div
@@ -130,7 +130,7 @@ export default function Skills() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.04, duration: 0.4 }}
-              className="px-4 py-2 rounded-full text-sm border border-stone-200 text-stone-500 hover:border-orange-200 hover:text-orange-600 hover:bg-orange-100 transition-all duration-200 cursor-default"
+              className="px-4 py-2 rounded-full text-sm border border-stone-300 text-stone-700 hover:border-orange-200 hover:text-orange-600 hover:bg-orange-100 transition-all duration-200 cursor-default"
             >
               {badge}
             </motion.span>
